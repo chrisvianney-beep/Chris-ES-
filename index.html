@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chris Electric Solutions - Bookings & Reviews</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f7f6;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .header-section {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .business-logo {
+      max-width: 150px;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    h1 {
+      color: #2c3e50;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #3498db;
+      color: white;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+      margin-top: 18px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    .review-item {
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+    }
+
+    .review-item:last-child {
+      border-bottom: none;
+    }
+
+    .stars {
+      color: #f39c12;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header-section">
+    <img src="logo.png" alt="Chris Electric Solutions Logo" class="business-logo">
+    <h1>Chris Electric Solutions</h1>
+    <p>Professional Electrical Services & Consultations</p>
+  </div>
+
+  <div class="card">
+    <h2>Book an Appointment</h2>
+    <form action="https://formsubmit.co/your-email@example.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Booking Request - Chris Electric Solutions">
+
+      <label for="name">Your Full Name</label>
+      <input type="text" id="name" name="Client Name" required placeholder="John Doe">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="Client Email" required placeholder="john@example.com">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="Phone Number" required placeholder="(555) 000-0000">
+
+      <label for="location">Service Location / Address</label>
+      <input type="text" id="location" name="Service Location" required placeholder="123 Main St, Apt 4B, City, ZIP">
+
+      <label for="details">Describe What You Need Done</label>
+      <textarea id="details" name="Service Request Details" rows="4" required placeholder="Example: I need new outlets installed in my kitchen and an estimate for panel repairs..."></textarea>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="Preferred Date" required>
+
+      <label for="time">Preferred Time</label>
+      <input type="time" id="time" name="Preferred Time" required>
+
+      <button type="submit">Submit Booking Request</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Rate Our Service</h2>
+    <form action="https://formsubmit.co/your-email@example.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Service Review - Chris Electric Solutions">
+
+      <label for="reviewer-name">Your Name</label>
+      <input type="text" id="reviewer-name" name="Reviewer Name" required placeholder="Jane Doe">
+
+      <label for="rating">Rating</label>
+      <select id="rating" name="Star Rating" required>
+        <option value="5 Stars">5 Stars - Excellent</option>
+        <option value="4 Stars">4 Stars - Very Good</option>
+        <option value="3 Stars">3 Stars - Average</option>
+        <option value="2 Stars">2 Stars - Poor</option>
+        <option value="1 Star">1 Star - Terrible</option>
+      </select>
+
+      <label for="comments">Feedback</label>
+      <textarea id="comments" name="Client Feedback" rows="4" placeholder="Tell us about your experience..." required></textarea>
+
+      <button type="submit">Submit Review</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Customer Reviews</h2>
+    <div id="reviews-list">
+      <div class="review-item">
+        <strong>Alex M.</strong> <span class="stars">★★★★★</span>
+        <p>Chris showed up right on time and fixed our main circuit issue quickly. Highly recommended!</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
+
